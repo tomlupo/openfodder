@@ -5,7 +5,7 @@ name: Web
 
 on:
   push:
-    branches: [master, feat/iphone-web]
+    branches: [main, feat/iphone-web]
   workflow_dispatch:
 
 permissions:

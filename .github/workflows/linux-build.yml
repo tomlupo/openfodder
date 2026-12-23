@@ -55,7 +55,7 @@ jobs:
           name: OpenFodder-linux-latest
           path: OpenFodder-linux-latest.zip
       - name: Discord notification
-        if: always() && github.event_name == 'push' && github.ref == 'refs/heads/master'
+        if: always() && github.event_name == 'push' && github.ref == 'refs/heads/main'
         shell: pwsh
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
